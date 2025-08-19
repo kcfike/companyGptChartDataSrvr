@@ -1,0 +1,17 @@
+chatHistDB\
+.env
+.db
+.pdf
+.md
+.png
+.docx
+.gitattributes
+.gitignore
+chartData-env/
+chartData-env
+chartData-env\
+launch.json
+.vscode
+.vscode/
+imageData
+docData

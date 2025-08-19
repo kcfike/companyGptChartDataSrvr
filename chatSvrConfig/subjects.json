@@ -1,0 +1,71 @@
+[
+    {
+        "subjectCode": "ChatLow",
+        "subjectName": "GPT 3.5",
+        "subjectEndPoint": "llmchatlow",
+        "subjectDesc": "OpenAI GPT 3.5 Model"
+    },
+    {
+        "subjectCode": "ChatHigh",
+        "subjectName": "GPT 4.0",
+        "subjectEndPoint": "llmchathigh",
+        "subjectDesc": "OpenAI GPT 4.0 Model"
+    },
+    {
+        "subjectCode": "GroqHigh",
+        "subjectName": "Groq Llama3",
+        "subjectEndPoint": "llmchatgroqhigh",
+        "subjectDesc": "Fast response Llama3 in Groq environment"
+    },
+    {
+        "subjectCode": "Adaptive SOW",
+        "subjectName": "Adaptive SOW",
+        "subjectEndPoint": "llmqalow",
+        "subjectDesc": "Project information"
+    },
+    {
+        "subjectCode": "Adaptive SOW Large Chunk",
+        "subjectName": "Adaptive SOW Large",
+        "subjectEndPoint": "llmqaturbo",
+        "subjectDesc": "Project information"
+    },
+    {
+        "subjectCode": "NTIA_Vol2KS",
+        "subjectName": "NTIA Kansas Volume 2",
+        "subjectEndPoint": "llmqaturbo",
+        "subjectDesc": "NTIA Kansas information"
+    },
+    {
+        "subjectCode": "BEAD NOFO",
+        "subjectName": "BEAD NOFO Information",
+        "subjectEndPoint": "llmqaturbo",
+        "subjectDesc": "BEAD NOFO information"
+    },
+    {
+        "subjectCode": "BEAD_Reg_Gde_KS",
+        "subjectName": "Kansas BEAD Guide",
+        "subjectEndPoint": "llmqaturbo",
+        "subjectDesc": "Kansas BEAD information"
+    },
+    {
+        "subjectCode": "Adaptive Scope",
+        "subjectName": "Scope Definition with Link",
+        "subjectEndPoint": "llmqalink",
+        "subjectDesc": "Scope information"
+    },
+    {
+        "subjectCode": "CCA Service Query",
+        "subjectName": "Moss Adams Services",
+        "subjectEndPoint": "llmmicrosrv",
+        "subjectDesc": "Query Moss Adams services.",
+        "vectorSource": "CCA Service Description",
+        "vectorRecCnt": 2,
+        "microSrvURL": "http://10.0.0.62:8890/masrvcqry"
+    },
+    {
+        "subjectCode": "HugFace",
+        "subjectName": "Hugging Face - Mistral-7B",
+        "subjectEndPoint": "llmchathugface",
+        "subjectDesc": "Evaluation access to Hugging Face models"
+    }
+]
