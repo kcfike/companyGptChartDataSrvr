@@ -1,0 +1,18 @@
+Any Markdown content.  Probably a view of the data here
+
+```chartdata_bar
+{
+  "data": [
+    { "name": "A", "value": 12 },
+    { "name": "B", "value": 19 },
+    { "name": "C", "value": 8 },
+    { "name": "D", "value": 10}
+  ],
+  "xKey": "name",
+  "yKey": "value",
+  "xLable": "Category",
+  "yLable": "Quantity",
+  "title": "Sample Bar Chart"
+}
+```
+Any Markdown content. Probably an AI explanation of the data results here.

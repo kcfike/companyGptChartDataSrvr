@@ -49,23 +49,14 @@ class sampleChartDataHandler(baseHandler):
             userSubject = bodyData.get('subject')
             userSystem = bodyData.get('systemPrompt')
             userPrompt = bodyData.get('prompt')
-            
-            sampleData = """Any Markdown content.  Probably a view of the data here
 
-```chartdata_bar
-{
-  "data": [
-    { "name": "A", "value": 12 },
-    { "name": "B", "value": 19 }
-  ],
-  "xKey": "name",
-  "yKey": "value",
-  "title": "Sample Bar Chart"
-}
-```
-Any Markdown content. Probably an AI explanation of the data results here.
+            ### Get test data from a file. 
+            fileName = 'testChartData.txt'
+            folderName = './chatSvrConfig'
+            file_path = os.path.join(folderName, fileName)
+            with open(file_path, 'r') as file:
+                sampleData = file.read()
 
-"""
             self.write(sampleData)
         except json.JSONDecodeError:
             self.set_status(400) # Bad request

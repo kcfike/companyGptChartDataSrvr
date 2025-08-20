@@ -52,11 +52,10 @@ docker tag util-microsrvr:latest lkdenherder/util-microsrvr:latest
 docker push lkdenherder/util-microsrvr:latest
 
 ### For Windows Containers
-docker build --platform windows/amd64 -t util-win-microsrvr .
-docker run -d --env-file C:\aiTest\chatSvrConfig\.env -p 8890:8890 -v C:\aiTest\chatSvrConfig:c:\app\chatSvrConfig --name util-win-microsrvr util-win-microsrvr
-docker run -d --env-file C:\aiTest\chatSvrConfigWin\.env -p 8890:8890 -v C:\aiTest\chatSvrConfigWin:c:\app\chatSvrConfig --name util-win-microsrvr util-win-microsrvr
+docker build --platform windows/amd64 -t chartdata-win-microsrvr .
+docker run -d --env-file C:\aiTest\chatSvrConfigWin\.env -p 8893:8893 -v C:\aiTest\chatSvrConfigWin:c:\app\chatSvrConfig --name chartdata-win-microsrvr chartdata-win-microsrvr
 
 docker Windows images
-docker tag util-win-microsrvr:latest lkdenherder/util-win-microsrvr:latest
-docker push lkdenherder/util-win-microsrvr:latest
+docker tag chartdata-win-microsrvr:latest lkdenherder/chartdata-win-microsrvr:latest
+docker push lkdenherder/chartdata-win-microsrvr:latest
 
